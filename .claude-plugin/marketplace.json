@@ -1,0 +1,5 @@
+{
+  "name": "claude-forest-theme",
+  "owner": { "name": "GuavaKhan" },
+  "plugins": [{ "name": "sundial", "source": "./" }]
+}

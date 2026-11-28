@@ -1,0 +1,6 @@
+{
+  "name": "sundial",
+  "version": "0.1.0",
+  "description": "A sky backdrop: the sun crosses from dawn to dusk as your usage limit fills, and a forest grows on the hills as the context window fills.",
+  "types": "./types/index.d.ts"
+}
